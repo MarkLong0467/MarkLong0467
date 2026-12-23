@@ -1,5 +1,5 @@
 {
- "key": "df246272",
+ "key": "7b474fb3",
  "stars": 3,
  "contributions": 1075,
  "repos": 3,
@@ -111,9 +111,13 @@
    {
     "c": 0,
     "day": 22,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 23,
     "today": true
    },
-   null,
    null,
    null,
    null
